@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-31T20:33:27 IST" name="Default suite" finished-at="2026-03-31T20:33:37 IST" duration-ms="10326">
+    <groups>
+    </groups>
+    <test started-at="2026-03-31T20:33:27 IST" name="Default test" finished-at="2026-03-31T20:33:37 IST" duration-ms="10326">
+      <class name="ZuricProject.ZuricProject1_1.zuricTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:ZuricProject.ZuricProject1_1.zuricTest@458342d3]" started-at="2026-03-31T20:33:27 IST" name="setup" finished-at="2026-03-31T20:33:34 IST" duration-ms="7178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="selectState()[pri:1, instance:ZuricProject.ZuricProject1_1.zuricTest@458342d3]" started-at="2026-03-31T20:33:34 IST" name="selectState" finished-at="2026-03-31T20:33:36 IST" duration-ms="1565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectState -->
+        <test-method signature="verifyErrorMessagedestinations()[pri:2, instance:ZuricProject.ZuricProject1_1.zuricTest@458342d3]" started-at="2026-03-31T20:33:36 IST" name="verifyErrorMessagedestinations" finished-at="2026-03-31T20:33:36 IST" duration-ms="340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyErrorMessagedestinations -->
+        <test-method signature="chooseDestination()[pri:3, instance:ZuricProject.ZuricProject1_1.zuricTest@458342d3]" started-at="2026-03-31T20:33:36 IST" name="chooseDestination" finished-at="2026-03-31T20:33:37 IST" duration-ms="1176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- chooseDestination -->
+      </class> <!-- ZuricProject.ZuricProject1_1.zuricTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
